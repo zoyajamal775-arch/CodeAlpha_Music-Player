@@ -1,0 +1,120 @@
+body {
+  background: #121212;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.player {
+  width: 420px;
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #000;
+}
+
+#nowPlaying {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #1db954;
+  font-weight: bold;
+}
+
+#playlist {
+  max-height: 250px;
+  overflow-y: auto;
+  border: 1px solid #333;
+  padding: 10px;
+  background: #111;
+  margin-bottom: 15px;
+}
+
+.song {
+  padding: 8px;
+  margin-bottom: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  background: #222;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s;
+}
+
+.song:hover {
+  background: #333;
+}
+
+.song.active {
+  background: #1db954;
+  color: #fff;
+  font-weight: bold;
+}
+
+.cover {
+  display: flex;
+  gap: 2px;
+}
+
+.cover span {
+  display: block;
+  width: 4px;
+  height: 10px;
+  background: #fff;
+  border-radius: 2px;
+  animation: bounce 0.8s infinite;
+  animation-play-state: paused;
+}
+
+.song.active .cover span {
+  animation-play-state: running;
+}
+
+@keyframes bounce {
+  0% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+  100% { transform: scaleY(0.3); }
+}
+
+.controls {
+  text-align: center;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 3px;
+  background: #1db954;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #1ed760;
+}
+
+.volume {
+  margin-top: 10px;
+  text-align: center;
+}
+
+input[type=range] {
+  width: 80%;
+}
+.add-songs {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.add-songs button {
+  background: #ff6f61;
+}
+
+.add-songs button:hover {
+  background: #ff856f;
+}
